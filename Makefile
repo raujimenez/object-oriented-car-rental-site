@@ -35,3 +35,4 @@ main_window.o: main_window.cpp *.h
 	
 clean:
 	rm -rf errors_* *.o test_vehicle test_rental_site test_view test_controller main expected.txt
+.PHONY: test clean
