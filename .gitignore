@@ -1,0 +1,8 @@
+*.o
+main
+test_vehicle
+test_rental_site
+test_view
+test_controller
+errors_*
+expected.txt
